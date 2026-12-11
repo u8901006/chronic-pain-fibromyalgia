@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Chronic Pain · 纖維肌痛症與慢性疼痛文獻日報 · 2026年12月12日</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,'Noto Sans TC',sans-serif;background:#0f172a;color:#e2e8f0;line-height:1.7;min-height:100vh}
+.container{max-width:900px;margin:0 auto;padding:20px}
+.header{text-align:center;padding:48px 20px 32px;background:linear-gradient(135deg,#1e3a5f 0%,#2d1b69 50%,#1a1a2e 100%);border-radius:20px;margin-bottom:32px;position:relative;overflow:hidden}
+.header::before{content:'';position:absolute;top:-50%;left:-50%;width:200%;height:200%;background:radial-gradient(circle,rgba(99,102,241,0.1) 0%,transparent 60%);animation:pulse 4s ease-in-out infinite}
+@keyframes pulse{0%,100%{transform:scale(1)}50%{transform:scale(1.05)}}
+.header-icon{font-size:64px;margin-bottom:12px;display:block}
+.header h1{font-size:28px;color:#f1f5f9;margin-bottom:6px;letter-spacing:1px}
+.header .subtitle{color:#94a3b8;font-size:15px}
+.header .meta{display:flex;justify-content:center;gap:24px;margin-top:16px;color:#cbd5e1;font-size:14px}
+.header .meta span{display:flex;align-items:center;gap:6px}
+.section-title{font-size:20px;color:#f1f5f9;margin:32px 0 16px;padding-bottom:8px;border-bottom:2px solid #334155;display:flex;align-items:center;gap:8px}
+.section-title .icon{font-size:22px}
+.summary-box{background:linear-gradient(135deg,#1e293b 0%,#1a2332 100%);border:1px solid #334155;border-radius:16px;padding:24px;margin:20px 0;font-size:15px;color:#cbd5e1;line-height:1.8}
+.paper-card{background:#1e293b;border:1px solid #334155;border-radius:16px;padding:24px;margin:16px 0;transition:transform 0.2s,box-shadow 0.2s}
+.paper-card:hover{transform:translateY(-2px);box-shadow:0 8px 24px rgba(0,0,0,0.3)}
+.paper-card.top-pick{border-left:4px solid #8b5cf6;background:linear-gradient(135deg,#1e293b 0%,#1a1f35 100%)}
+.paper-rank{font-size:24px;font-weight:700;color:#8b5cf6;float:left;margin-right:12px;line-height:1}
+.paper-emoji{font-size:28px;display:inline-block;margin-right:8px}
+.paper-title{font-size:17px;color:#f1f5f9;margin:8px 0;line-height:1.5}
+.paper-journal{font-size:13px;color:#64748b;margin-bottom:8px}
+.paper-summary{font-size:14px;color:#cbd5e1;margin:12px 0;line-height:1.8}
+.paper-tags{display:flex;flex-wrap:wrap;gap:6px;margin-top:12px}
+.tag{background:#2d1b69;color:#c4b5fd;font-size:12px;padding:3px 10px;border-radius:12px;display:inline-block}
+.utility-badge{font-size:12px;padding:3px 10px;border-radius:12px;display:inline-block;font-weight:600;margin-left:8px}
+.utility-high{background:#065f46;color:#6ee7b7}
+.utility-mid{background:#713f12;color:#fcd34d}
+.utility-low{background:#7f1d1d;color:#fca5a5}
+.pico{display:grid;grid-template-columns:repeat(2,1fr);gap:8px;margin:12px 0;padding:12px;background:#0f172a;border-radius:10px}
+.pico-item{font-size:13px;color:#94a3b8;display:flex;gap:6px}
+.pico-label{background:#8b5cf6;color:#fff;font-weight:700;width:22px;height:22px;border-radius:50%;display:flex;align-items:center;justify-content:center;flex-shrink:0;font-size:12px}
+.paper-link{display:inline-block;color:#818cf8;text-decoration:none;font-size:14px;margin-top:8px;transition:color 0.2s}
+.paper-link:hover{color:#a78bfa}
+.topic-section{margin:24px 0}
+.topic-bar-row{display:flex;align-items:center;gap:12px;margin:8px 0}
+.topic-label{color:#94a3b8;font-size:14px;min-width:100px;text-align:right}
+.topic-bar-track{flex:1;height:8px;background:#1e293b;border-radius:4px;overflow:hidden}
+.topic-bar-fill{height:100%;background:linear-gradient(90deg,#8b5cf6,#6366f1);border-radius:4px;transition:width 0.5s}
+.topic-count{color:#818cf8;font-size:14px;font-weight:600;min-width:24px}
+.keywords-section{display:flex;flex-wrap:wrap;gap:8px;margin:16px 0}
+.keyword{background:#1e293b;border:1px solid #334155;color:#94a3b8;font-size:13px;padding:5px 14px;border-radius:20px}
+.footer{text-align:center;padding:32px 20px;margin-top:40px;border-top:1px solid #1e293b}
+.footer a{color:#818cf8;text-decoration:none;margin:0 8px;font-size:14px}
+.footer a:hover{color:#a78bfa;text-decoration:underline}
+.footer .footer-note{color:#475569;font-size:12px;margin-top:12px}
+.footer .clinic-links{margin:20px 0;display:flex;flex-wrap:wrap;justify-content:center;gap:16px}
+.footer .clinic-links a{background:#1e293b;border:1px solid #334155;padding:10px 20px;border-radius:12px;font-size:14px;display:inline-flex;align-items:center;gap:6px;transition:all 0.2s}
+.footer .clinic-links a:hover{background:#2d1b69;border-color:#8b5cf6;color:#c4b5fd;text-decoration:none}
+@media(max-width:640px){
+  .container{padding:12px}
+  .header h1{font-size:22px}
+  .pico{grid-template-columns:1fr}
+  .topic-label{min-width:80px;font-size:13px}
+  .header .meta{flex-direction:column;gap:8px}
+}
+</style>
+</head>
+<body>
+<div class="container">
+  <div class="header">
+    <span class="header-icon">🩺</span>
+    <h1>Chronic Pain · 纖維肌痛症與慢性疼痛文獻日報</h1>
+    <div class="subtitle">每日自動更新</div>
+    <div class="meta">
+      <span>📅 2026年12月12日（週六）</span>
+      <span>📊 6 篇文獻</span>
+      <span>Powered by PubMed + NVIDIA AI</span>
+    </div>
+  </div>
+
+  <div class="section-title"><span class="icon">📋</span> 今日文獻趨勢</div>
+  <div class="summary-box">今日文獻揭示了纖維肌痛症管理中疾病概念框架對治療決策的關鍵影響、利用光譜技術進行客觀診斷的潛力，以及營養障礙與自身疾病之間的複雜關聯，反映出從單一藥物治療向整合神經生物學、診斷工具與生活行為介入的轉變趨勢。</div>
+
+  <div class="section-title"><span class="icon">⭐</span> 今日精選 TOP Picks</div>
+      <div class="paper-card top-pick">
+        <div class="paper-rank">#1</div>
+        <div class="paper-emoji">🧠</div>
+        <span class="utility-badge utility-high">高實用性</span>
+        <h3 class="paper-title">纖維肌痛症醫療人員的疾病概念框架影響pregabalin處方與非藥物策略</h3>
+        <div class="paper-journal">Journal of clinical rheumatology : practical reports on rheumatic &amp; musculoskeletal diseases · Disease Conceptualization as a Determinant of Pregabalin Dosing and Nonpharmacological Strategy in Fibromyalgia: Results From the Panamerican League of Associations for Rheumatology-FibroLatam Survey of Rheumatologists.</div>
+        <p class="paper-summary">rheumatologist對纖維肌痛症是視為心理社會因素還是中樣敏感化的認知，顯著影響了pregabalin的目標劑量與非藥物介入（如運動）的建議頻率，年資較老者傾向神經生物學框架，年資較少者則傾向心理社會框架。</p>
+        
+      <div class="pico">
+        <div class="pico-item"><span class="pico-label">P</span>18個拉丁美洲國家的434例風濕科醫生</div>
+        <div class="pico-item"><span class="pico-label">I</span>基於疾病概念框架的pregabalin處方與非藥物治療建議</div>
+        <div class="pico-item"><span class="pico-label">C</span>心理社會導向與中樣敏感化導向醫生的處方習慣比較</div>
+        <div class="pico-item"><span class="pico-label">O</span>pregabalin目標劑量( mg/day)與非藥物介入推薦頻率之差異</div>
+      </div>
+        <div class="paper-tags"><span class="tag">慢性疼痛</span><span class="tag">藥物治療</span><span class="tag">心理治療</span><span class="tag">中樣敏感化</span><span class="tag">社會心理</span></div>
+        <a class="paper-link" href="https://pubmed.ncbi.nlm.nih.gov/43170553/" target="_blank">閱讀原文 →</a>
+      </div>
+      <div class="paper-card top-pick">
+        <div class="paper-rank">#2</div>
+        <div class="paper-emoji">🔬</div>
+        <span class="utility-badge utility-mid">中實用性</span>
+        <h3 class="paper-title">利用ATR-FTIR光譜與化統學識別纖維肌痛症血漿生物標誌</h3>
+        <div class="paper-journal">PloS one · Exploratory analysis between fibromyalgia symptoms and ATR-FTIR blood spectroscopy using chemometrics: A proof-of-concept study.</div>
+        <p class="paper-summary">血漿ATR-FTIR光譜結合化統學模型，能夠對纖維肌痛症患者的中度至重度疼痛、運動恐懼、災難化、症狀影響、生活品質及焦慮表現出高準確率的分類效能，提供了一種潛在的客觀生物標誌檢測工具。</p>
+        
+      <div class="pico">
+        <div class="pico-item"><span class="pico-label">P</span>126例纖維肌痛症患者與126例對照組</div>
+        <div class="pico-item"><span class="pico-label">I</span>血漿中ATR-FTIR光譜分析配合化統學技術</div>
+        <div class="pico-item"><span class="pico-label">C</span>纖維肌痛症群與對照群比較</div>
+        <div class="pico-item"><span class="pico-label">O</span>不同症狀層級(中度/重度)下的分類準確率</div>
+      </div>
+        <div class="paper-tags"><span class="tag">纖維肌痛症</span><span class="tag">生物標誌</span><span class="tag">神經科學</span><span class="tag">診斷</span><span class="tag">化學光譜</span></div>
+        <a class="paper-link" href="https://pubmed.ncbi.nlm.nih.gov/43165525/" target="_blank">閱讀原文 →</a>
+      </div>
+      <div class="paper-card top-pick">
+        <div class="paper-rank">#3</div>
+        <div class="paper-emoji">🥗</div>
+        <span class="utility-badge utility-mid">中實用性</span>
+        <h3 class="paper-title">纖維肌痛症婦女的正向膚食傾向、身體形象與心理狀態</h3>
+        <div class="paper-journal">Clinical rheumatology · Orthorexic tendencies, body image, and psychological status in women with fibromyalgia syndrome: a cross-sectional controlled study.</div>
+        <p class="paper-summary">纖維肌痛症婦女表現出顯著高於對照組的正向膚食傾向，該傾向與較高的教育水準及較重的憂鬱與焦慮症狀相關，提醒臨床工作者在評估纖維肌痛症婦女時，應關注其飲食習慣與心理健康的雙向影響。</p>
+        
+      <div class="pico">
+        <div class="pico-item"><span class="pico-label">P</span>86例纖維肌痛症婦女與86例健康對照組</div>
+        <div class="pico-item"><span class="pico-label">I</span>正向膚食傾向評估(ORTO-11)與心理指標比較</div>
+        <div class="pico-item"><span class="pico-label">C</span>FMS群與健康對照組間的差異</div>
+        <div class="pico-item"><span class="pico-label">O</span>正向膚食傾向患病率差異及相關因子</div>
+      </div>
+        <div class="paper-tags"><span class="tag">纖維肌痛症</span><span class="tag">心理狀態</span><span class="tag">憂鬱症</span><span class="tag">焦慮症</span><span class="tag">生活品質</span><span class="tag">飲食習慣</span></div>
+        <a class="paper-link" href="https://pubmed.ncbi.nlm.nih.gov/43164947/" target="_blank">閱讀原文 →</a>
+      </div>
+  <div class="section-title"><span class="icon">📚</span> 其他值得關注的文獻</div>
+      <div class="paper-card">
+        <div class="paper-emoji">🧠</div>
+        <span class="utility-badge utility-high">高</span>
+        <h3 class="paper-title">纖維肌痛症醫療人員的疾病概念框架影響pregabalin處方與非藥物策略</h3>
+        <div class="paper-journal">Journal of clinical rheumatology : practical reports on rheumatic &amp; musculoskeletal diseases</div>
+        <p class="paper-summary">rheumatologist對纖維肌痛症是視為心理社會因素還是中樣敏感化的認知，顯著影響了pregabalin的目標劑量與非藥物介入（如運動）的建議頻率，年資較老者傾向神經生物學框架，年資較少者則傾向心理社會框架。</p>
+        <div class="paper-tags"><span class="tag">慢性疼痛</span><span class="tag">藥物治療</span><span class="tag">心理治療</span><span class="tag">中樣敏感化</span><span class="tag">社會心理</span></div>
+        <a class="paper-link" href="https://pubmed.ncbi.nlm.nih.gov/43170553/" target="_blank">PubMed →</a>
+      </div>
+      <div class="paper-card">
+        <div class="paper-emoji">🔬</div>
+        <span class="utility-badge utility-mid">中</span>
+        <h3 class="paper-title">利用ATR-FTIR光譜與化統學識別纖維肌痛症血漿生物標誌</h3>
+        <div class="paper-journal">PloS one</div>
+        <p class="paper-summary">血漿ATR-FTIR光譜結合化統學模型，能夠對纖維肌痛症患者的中度至重度疼痛、運動恐懼、災難化、症狀影響、生活品質及焦慮表現出高準確率的分類效能，提供了一種潛在的客觀生物標誌檢測工具。</p>
+        <div class="paper-tags"><span class="tag">纖維肌痛症</span><span class="tag">生物標誌</span><span class="tag">神經科學</span><span class="tag">診斷</span><span class="tag">化學光譜</span></div>
+        <a class="paper-link" href="https://pubmed.ncbi.nlm.nih.gov/43165525/" target="_blank">PubMed →</a>
+      </div>
+      <div class="paper-card">
+        <div class="paper-emoji">🥗</div>
+        <span class="utility-badge utility-mid">中</span>
+        <h3 class="paper-title">纖維肌痛症婦女的正向膚食傾向、身體形象與心理狀態</h3>
+        <div class="paper-journal">Clinical rheumatology</div>
+        <p class="paper-summary">纖維肌痛症婦女表現出顯著高於對照組的正向膚食傾向，該傾向與較高的教育水準及較重的憂鬱與焦慮症狀相關，提醒臨床工作者在評估纖維肌痛症婦女時，應關注其飲食習慣與心理健康的雙向影響。</p>
+        <div class="paper-tags"><span class="tag">纖維肌痛症</span><span class="tag">心理狀態</span><span class="tag">憂鬱症</span><span class="tag">焦慮症</span><span class="tag">生活品質</span><span class="tag">飲食習慣</span></div>
+        <a class="paper-link" href="https://pubmed.ncbi.nlm.nih.gov/43164947/" target="_blank">PubMed →</a>
+      </div>
+
+  <div class="section-title"><span class="icon">📊</span> 主題分佈</div><div class="topic-section">
+        <div class="topic-bar-row">
+          <span class="topic-label">纖維肌痛症</span>
+          <div class="topic-bar-track"><div class="topic-bar-fill" style="width:100%"></div></div>
+          <span class="topic-count">5</span>
+        </div>
+        <div class="topic-bar-row">
+          <span class="topic-label">慢性疼痛</span>
+          <div class="topic-bar-track"><div class="topic-bar-fill" style="width:60%"></div></div>
+          <span class="topic-count">3</span>
+        </div></div>
+  <div class="section-title"><span class="icon">🏷️</span> 關鍵字</div><div class="keywords-section"><span class="keyword">纖維肌痛症</span><span class="keyword">慢性疼痛</span><span class="keyword">中樣敏感化</span><span class="keyword">生物標誌</span><span class="keyword">藥物治療</span><span class="keyword">心理介入</span></div>
+
+  <div class="footer">
+    <div class="clinic-links">
+      <a href="https://www.leepsyclinic.com/" target="_blank">🏥 李政洋身心診所首頁</a>
+      <a href="https://blog.leepsyclinic.com/" target="_blank">📩 訂閱電子報</a>
+      <a href="https://buymeacoffee.com/CYlee" target="_blank">☕ Buy me a coffee</a>
+    </div>
+    <div class="footer-note">
+      資料來源：PubMed · 分析模型：nvidia/nemotron-3.5-lightning-30b-a3b<br>
+      <a href="https://github.com/u8901006/chronic-pain-fibromyalgia" target="_blank">GitHub</a>
+    </div>
+  </div>
+</div>
+</body>
+</html>
